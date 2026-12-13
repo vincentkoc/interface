@@ -9,9 +9,12 @@ This is the **public** repository for Uniswap Labs’ front-end interfaces, incl
 
 ## Install & Apps
 
+Use the versions in `.nvmrc` and `.bun-version`. The public mirror omits some workspaces, including `tools/uniswap-nx`. Installing from the frozen lockfile skips those missing workspaces. Nx commands that require them remain unavailable.
+
 ```bash
 git clone git@github.com:Uniswap/interface.git
-bun install
+cd interface
+bun install --frozen-lockfile
 bun web start
 ```
 

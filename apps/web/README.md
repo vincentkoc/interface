@@ -20,7 +20,7 @@ or visit [app.uniswap.org](https://app.uniswap.org).
 ## Running Locally
 
 ```bash
-bun install
+bun install --frozen-lockfile
 bun web dev
 ```
 

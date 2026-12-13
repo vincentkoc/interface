@@ -11,7 +11,7 @@ The extension is built with **WXT** (Vite-based) for both local development and 
 First, install dependencies from the top level of the monorepo:
 
 ```bash
-bun install
+bun install --frozen-lockfile
 ```
 
 ---

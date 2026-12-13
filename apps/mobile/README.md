@@ -219,13 +219,13 @@ Once all the setup steps above are completed, you're ready to try running the ap
 
 ### Run the app
 
-In the root directory, run `bun install` to install all the necessary npm packages.
+In the root directory, run `bun install --frozen-lockfile` to install all the necessary npm packages.
 
 Then run `bun mobile pod` to install all the necessary pods. (You may need to updated source repos with `pod repo update` if this fails.)
 
 Finally, run `bun mobile ios` to boot up the iOS Simulator and run the app inside it. The JS bundler (metro) should automatically open in a new terminal window. If it does not, start it manually with `bun start`.
 
-Or you can use one command to run them all one after the other: `bun install && bun pod && bun ios`
+Or you can use one command to run them all one after the other: `bun install --frozen-lockfile && bun pod && bun ios`
 
 You can also run the app from Xcode, which is necessary for any Swift related changes. Xcode will automatically start the metro bundler.
 
